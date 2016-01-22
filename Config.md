@@ -50,7 +50,7 @@
 
 ###Inter Amount
 * ```Percent / 100 + 1```.  Ex: ```1.10 = 10%```, ```1.005 = 0.05%```
-* Default: ```0.05%```
+* Default: ```1.005```
 
 ###Require Online
 * Whether or not player must be online to receive interest.
