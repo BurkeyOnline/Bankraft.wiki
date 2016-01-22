@@ -1,3 +1,6 @@
+## Note
+* Changing config values can cause issues if done incorrectly, if you experience any errors while doing so, change them back to the defaults shown here.
+
 ## Location
 * The config file should be located in the ```/plugins/Bankraft/``` folder.
 
@@ -15,3 +18,28 @@
 ## GUI Items
 ### Account Item
 * The item displayed in the ```/bank``` screen.  Default: ```CHEST```
+### Balance Item
+* The item displayed in the accounts screen to show amounts of money.
+* Default: ```GOLD_INGOT```
+### Deposit Item
+* The item displayed in the accounts screen that is clicked for depositing or withdrawing.
+* Default: ```EMERALD```
+### DepWith Item
+* The item displayed in the deposit/withdraw screen
+* Default: ```DIAMOND```
+### Back Item
+* The item displayed in the accounts screen, is clicked to return to the list screen
+* Default: ```BARRIER```
+### BackAccount Item
+* The item displayed in the deposit/withdraw screen, is clicked to return to account page.
+* Default: ```ARROW```
+### No Item
+* Item displayed when there are no bank accounts.
+* Default: ```SIGN```
+##Interest
+###Time Between
+* Time in seconds between each interest adding.
+* Default: ```120```
+###Amount
+* Percent / 100 + 100.  Ex: ```1.10 = 10%```, ```1.005 = 0.05%```
+* Default: ```0.05%```
