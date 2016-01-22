@@ -48,6 +48,10 @@
 * Time in seconds between each interest adding.
 * Default: ```120```
 
-###Amount
+###Inter Amount
 * Percent / 100 + 100.  Ex: ```1.10 = 10%```, ```1.005 = 0.05%```
 * Default: ```0.05%```
+
+###Require Online
+* Whether or not player must be online to receive interest.
+* Default: ```true```
