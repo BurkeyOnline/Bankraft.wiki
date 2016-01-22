@@ -1,3 +1,3 @@
 ## Welcome!
 
-[[Commands|command]]
+[[Commands|Commands]]
