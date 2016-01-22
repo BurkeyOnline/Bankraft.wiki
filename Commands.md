@@ -1,5 +1,5 @@
 ### The main commands:
-* /bank
+* ```/bank``` **Open the GUI**
 
 ### Sub-commands:
 * ```/bank create <name>``` **Create a bank account**
